@@ -1,6 +1,6 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg"><img src="./assets/header-light.svg" alt="TheBenchMark — I build web apps end to end and I'm exploring AI-powered security" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg"><img src="./assets/header-light.svg" alt="BlueWalker — I build web apps end to end and I'm exploring AI-powered security" width="100%"></picture>
 
-<a href="https://x.com/0xFACEFEEDx0"><img src="https://img.shields.io/badge/X-f2f0e9?style=flat&logo=x&logoColor=b34d17&labelColor=f2f0e9" alt="X"></a>
+<a href="https://x.com/bluewa1ker"><img src="https://img.shields.io/badge/X-f2f0e9?style=flat&logo=x&logoColor=b34d17&labelColor=f2f0e9" alt="X"></a>
 <a href="https://whoa.me"><img src="https://img.shields.io/badge/whoa.me-f2f0e9?style=flat&logo=astro&logoColor=b34d17" alt="whoa.me"></a>
 <a href="https://whoa.me/rss.xml"><img src="https://img.shields.io/badge/RSS-f2f0e9?style=flat&logo=rss&logoColor=b34d17" alt="RSS"></a>
 
